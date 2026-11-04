@@ -1,4 +1,7 @@
 # solve-captchas-on-openclaw
+
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 Zero-code guide to load the CapSolver browser extension into OpenClaw’s Chromium session so your agent can complete authorized web flows without getting stuck on CAPTCHA prompts.
 
 
